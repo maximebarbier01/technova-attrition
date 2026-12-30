@@ -3,14 +3,20 @@
 ## Objectif
 Identifier les facteurs de démission et prédire le risque d'attrition.
 
+**[Consulter le tableau de bord Power BI (PDF, 3 pages)](powerbi/TechNova.pdf)**
+
+Le rapport présente les départs par métier, les conditions de travail et les priorités RH. Il se consulte sans Power BI Desktop.
+
 ## Stack
 - Python 3.11
 - pandas / sklearn / shap
 - LightGBM / CatBoost / XGBoost
+- Power BI / DAX
 
 ## Structure
 - notebooks/ : EDA + modélisation
 - src/ : fonctions
+- [Tableau de bord Power BI](powerbi/README.md) : pilotage RH, conditions de travail et départs par métier.
 - data/ : données (non versionnées)
 
 ## Résultats
